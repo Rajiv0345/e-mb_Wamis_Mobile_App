@@ -1,0 +1,7 @@
+{
+  "name": "e-mb_Wamis_Mobile_App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
